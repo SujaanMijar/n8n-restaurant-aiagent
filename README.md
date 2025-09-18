@@ -8,9 +8,7 @@ It handles:
 - Order creation and logging in Google Sheets.
 - Promotions, discounts, and refunds handling.
 
-## Screenshots
 
-![Agent Screenshot](screenshots/ss.png)
 
 ## Usage
 
